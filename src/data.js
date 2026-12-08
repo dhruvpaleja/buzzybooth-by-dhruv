@@ -1,0 +1,173 @@
+// Every number here is from @buzzybooth_marketing's public reels tab (plays as shown on 8 Dec 2026)
+// or from BuzzyBooth's own case-study pages on buzzybooth.com.
+
+// type: guest = a real guest fills the cover; the rest open on a designed slide
+export const REELS = [
+  { id: "Df-zAWmCtJu", plays: 184, date: "Nov 20, 2026", type: "winner", guest: true, cap: "We have a November winner! Congratulations to our lucky BuzzyBooth monthly drawing winner at MILK+!" },
+  { id: "DaoPwzbC6W8", plays: 355, date: "Jul 10, 2026", type: "winner", guest: true, cap: "Congratulations to our July Monthly Drawing Winner from Pop & Pour Dirty Soda!" },
+  { id: "DZvwyBrCmC9", plays: 293, date: "Jun 18, 2026", type: "fact", guest: false, cap: "Do you know?" },
+  { id: "DZnvU0bCNTF", plays: 276, date: "Jun 15, 2026", type: "sms", guest: false, cap: "A little text goes a long way" },
+  { id: "DZafYVpiEl-", plays: 323, date: "Jun 10, 2026", type: "promo", guest: false, cap: "Tiny smiles, big memories, and lots of fun along the way" },
+  { id: "DZV7-maCHZx", plays: 202, date: "Jun 8, 2026", type: "spotlight", guest: false, cap: "Ocean views, delicious bites, and memories worth capturing" },
+  { id: "DZGV9luCPtL", plays: 248, date: "Jun 2, 2026", type: "fact", guest: false, cap: "Do you know?" },
+  { id: "DY5adeSiJYl", plays: 272, date: "May 28, 2026", type: "sms", guest: false, cap: "Good food, great vibes, and unforgettable nights" },
+  { id: "DYxcG3WiT4M", plays: 133, date: "May 25, 2026", type: "spotlight", guest: false, cap: "Straight smiles, big confidence, and fun memories" },
+  { id: "DYndFCoCQs4", plays: 176, date: "May 21, 2026", type: "promo", guest: false, cap: "Good energy, great drinks, and unforgettable moments" },
+  { id: "DYkedESCE4Q", plays: 137, date: "May 20, 2026", type: "fact", guest: false, cap: "Do you know? Guests notice background scents more than you think!" },
+  { id: "DYVVFcqCxV_", plays: 224, date: "May 14, 2026", type: "winner", guest: true, cap: "We have a winner at Trimmell, Anders & White Orthodontic!" },
+  { id: "DYP0VG5iVQn", plays: 352, date: "May 12, 2026", type: "moment", guest: true, cap: "Good drinks, great company, and nights worth remembering" },
+  { id: "DYNrI8diDVs", plays: 198, date: "May 11, 2026", type: "sms", guest: false, cap: "Texts that bring the party to life" },
+  { id: "DYAU1UJiPbi", plays: 103, date: "May 6, 2026", type: "spotlight", guest: false, cap: "Craft brews, good vibes, and unforgettable moments" },
+  { id: "DXrzQnzgvZB", plays: 91, date: "Apr 28, 2026", type: "sms", guest: false, cap: "Tee up the ultimate hangout" },
+  { id: "DXe-cgfghus", plays: 105, date: "Apr 23, 2026", type: "spotlight", guest: false, cap: "Boots on, good vibes all night" },
+  { id: "DXKqg9KgnIS", plays: 76, date: "Apr 15, 2026", type: "sms", guest: false, cap: "Turn every visit into a returning customer" },
+  { id: "DW9f-jtAlrW", plays: 232, date: "Apr 10, 2026", type: "spotlight", guest: false, cap: "Bright smiles, confident vibes, and picture-perfect moments!" },
+  { id: "DWmmCwAAin2", plays: 120, date: "Apr 1, 2026", type: "sms", guest: false, cap: "Turn up the buzz at Hurricanes" },
+];
+
+export const TYPES = {
+  winner: "$100 winner",
+  moment: "Guest moment",
+  promo: "Kiosk promo",
+  fact: "Did you know?",
+  sms: "SMS campaign",
+  spotlight: "Client spotlight",
+};
+
+// Six reels written from BuzzyBooth's own customer stories. Facts are quoted from each case-study page.
+export const STORIES = [
+  {
+    key: "brandys",
+    venue: "Brandy's",
+    place: "Bar · New York City",
+    url: "https://www.buzzybooth.com/case-studies/brandys-world-cup-opening-day",
+    color: "#0a57ff",
+    hooks: [
+      "This bar sent one text. Then this happened.",
+      "POV: you got this text on World Cup morning",
+      "970 texts went out. Count the people.",
+      "How a NYC bar packed the room for kickoff",
+      "Their guests gave them their numbers. For fun.",
+    ],
+    frames: [
+      { img: "img/brandys1.webp", text: null, note: "0–2s · Hook on a real booth photo. Big text, no logo yet." },
+      { img: "img/brandys-sms.webp", text: "The text they sent", note: "2–5s · Screen-record the actual SMS. Zoom on “See you soon!”", fit: "contain" },
+      { img: "img/brandys2.webp", text: "About 100 people showed up", note: "5–9s · Fast cuts of World Cup booth photos, on the beat." },
+      { img: "img/brandys3.webp", text: "Every one of these photos came from the booth", note: "9–12s · The twist: the photos built the list." },
+      { img: "img/brandys-crowd.webp", text: "Your bar could be next", note: "12–15s · End on the full room. Soft call to action." },
+    ],
+    facts: ["1,500+ contacts in about 3–4 months", "One SMS invite to 970 contacts", "About 100 people came on opening day"],
+  },
+  {
+    key: "hurricanes",
+    venue: "Hurricanes Bar",
+    place: "Bar · Huntington Beach, CA",
+    url: "https://www.buzzybooth.com/case-studies/hurricane-bar-and-grill",
+    color: "#f27a3d",
+    hooks: [
+      "The manager guessed wrong. By 3x.",
+      "160 tables booked from one message",
+      "He expected a third of this",
+      "What one text did for a beach bar",
+      "“3x what I thought would happen”",
+    ],
+    frames: [
+      { img: "img/hurr1.webp", text: null, note: "0–2s · Hook over the loudest guest photo." },
+      { img: "img/hurr-phone.webp", text: "They sent one offer to their guest list", note: "2–5s · Phone in hand, the message landing." },
+      { img: "img/hurr2.webp", text: "160 reservations", note: "5–8s · Number slams in. Hold for a beat." },
+      { img: "img/hurr-venue.webp", text: "“3x what I thought would happen!” Kerry, manager", note: "8–12s · His own words on screen, read out in voiceover." },
+      { img: "img/moment.webp", text: "It all starts at the booth", note: "12–15s · Booth glowing in a full room. End card." },
+    ],
+    facts: ["A promotion to about 3,000 contacts", "160 reservations", "About $6,000 in reported revenue"],
+  },
+  {
+    key: "minus5",
+    venue: "Minus5 Ice Bar",
+    place: "Ice bar · Las Vegas",
+    url: "https://www.buzzybooth.com/case-studies/minus5-ice-bar",
+    color: "#2aa7e0",
+    hooks: [
+      "Nobody used this photo booth. Then they made it free.",
+      "A bar made of ice had a booth no one touched",
+      "Guests paid for photos here. Almost nobody did.",
+      "Vegas, a bar at minus five, and one simple switch",
+      "Free beat paid. By a lot.",
+    ],
+    frames: [
+      { img: "img/ice-room.webp", text: null, note: "0–3s · Slow push into the ice room. Hook on screen." },
+      { img: "img/ice2.webp", text: "The old booth cost money. Hardly anyone paid.", note: "3–6s · Text only, quick." },
+      { img: "img/ice1.webp", text: "So they made it free", note: "6–9s · Guests in fur hats. Music kicks in." },
+      { img: "img/ice2.webp", text: "Now it runs at Mandalay Bay and The Venetian", note: "9–13s · Second location reveal." },
+      { img: "img/ice1.webp", text: "Would you take this photo?", note: "13–15s · Question ending to pull comments." },
+    ],
+    facts: ["Replaced a paid booth few people used", "28,616 guest media captures (two installs)", "Expanded to a second location"],
+  },
+  {
+    key: "bloody",
+    venue: "Bloody Mary Brunch Co.",
+    place: "Brunch restaurant",
+    url: "https://www.buzzybooth.com/case-studies/bloody-mary-brunch-company",
+    color: "#db3678",
+    hooks: [
+      "This brunch spot's secret is a pirate hat",
+      "1–2 reviews a week became 8–10. Here's the trick.",
+      "Put on the eye patch. Leave a review.",
+      "Brunch, but make it a photo shoot",
+      "The happiest reviewers in town",
+    ],
+    frames: [
+      { video: "vid/bloody.mp4", img: "img/bloody-poster.webp", text: null, note: "0–2s · Real guest boomerang, loops perfectly." },
+      { img: "img/bloody2.webp", text: "Pirate hats at brunch? Yes.", note: "2–5s · Funniest filter first." },
+      { img: "img/bloody1.webp", text: "Guests get the photo. You get the review.", note: "5–9s · The swap, explained in one line." },
+      { img: "img/bloody-poster.webp", text: "1–2 reviews a week → 8–10", note: "9–12s · Before and after, big." },
+      { img: "img/bloody2.webp", text: "Which filter are you?", note: "12–15s · Comment bait to end." },
+    ],
+    facts: ["Reviews went from 1–2 a week to 8–10", "Rating moved from 4.3 to 4.5", "1,862 guest media captures"],
+  },
+  {
+    key: "holey",
+    venue: "Holey Moley Golf Club",
+    place: "Mini golf · 7 locations",
+    url: "https://www.buzzybooth.com/case-studies/holey-moley-golf-club",
+    color: "#1d9b63",
+    hooks: [
+      "Walk in as you. Walk out as a pro golfer.",
+      "This mini golf booth turns you into a pro",
+      "Wait for the last second",
+      "They tried it at one course. Now it's at seven.",
+      "130,000 photos and counting",
+    ],
+    frames: [
+      { video: "vid/holey.mp4", img: "img/holey-poster.webp", text: null, note: "0–3s · Their real AI golfer video. No text for 1s, then hook." },
+      { img: "img/holey-course.webp", text: "It starts at this booth on the course", note: "3–6s · Show the booth in place." },
+      { img: "img/holey-wall.webp", text: "Guests get their photo by text", note: "6–9s · Grid of guest photos fills in." },
+      { img: "img/holey-poster.webp", text: "One course tried it. Now it's at seven.", note: "9–12s · The growth line." },
+      { img: "img/holey-wall.webp", text: "Tag who you'd play with", note: "12–15s · Tag prompt to spread it." },
+    ],
+    facts: ["130,000+ guest photos in about 7 months", "4,000+ reviews", "100+ guest video testimonials"],
+  },
+  {
+    key: "dental",
+    venue: "Hometown Dental",
+    place: "Dental practice",
+    url: "https://www.buzzybooth.com/case-studies/hometown-dental",
+    color: "#e9a20a",
+    hooks: [
+      "Patients filming happy videos. At the dentist.",
+      "The waiting room nobody wants to leave",
+      "30+ patients filmed a testimonial. At the dentist.",
+      "What if the dentist was the fun part?",
+      "This dental team found the cheat code",
+    ],
+    frames: [
+      { img: "img/dental-wall.webp", text: null, note: "0–2s · Wall of patient photos, hook on top." },
+      { img: "img/dental-team.webp", text: "Meet the team that tried it", note: "2–5s · Real team photo, warm." },
+      { img: "img/dental-wall.webp", text: "535 photos and videos in four months", note: "5–9s · Count up on screen." },
+      { img: "img/dental-team.webp", text: "30+ patients filmed a video testimonial", note: "9–12s · Play one real testimonial here." },
+      { img: "img/dental-wall.webp", text: "Would your patients do this?", note: "12–15s · Question close." },
+    ],
+    facts: ["535 patient photos and videos in 4 months", "201 social shares", "30+ patient video testimonials"],
+  },
+];
+
+export const LOGOS = ["hilton.png", "hard-rock.png", "sheraton.svg", "clarins.png", "menchies.png", "orangetheory.png"];

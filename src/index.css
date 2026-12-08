@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* BuzzyBooth tokens, read from buzzybooth.com's own CSS and logo (8 Dec 2026) */
+@theme {
+  --color-blue: #0a57ff;
+  --color-blue2: #165dff;
+  --color-ink: #14120f;
+  --color-navy: #111936;
+  --color-stone: #655f5a;
+  --color-sand: #eee9e4;
+  --color-line: #e7e2dd;
+  --color-cream: #faf8f5;
+  --color-pink: #db3678;
+  --color-amber: #e9a20a;
+  --color-orange: #f27a3d;
+  --color-green: #1d9b63;
+  --font-sans: "Instrument Sans", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+}
+
+html { -webkit-font-smoothing: antialiased; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: var(--color-ink); background: var(--color-cream); }
+
+.display { font-weight: 700; letter-spacing: -0.045em; line-height: 0.96; }
+.h2 { font-weight: 700; letter-spacing: -0.035em; line-height: 1.03; }
+.serif { font-family: var(--font-serif); font-weight: 400; font-style: italic; letter-spacing: -0.01em; }
+.tabnum { font-variant-numeric: tabular-nums; }
+.no-bar { scrollbar-width: none; }
+.no-bar::-webkit-scrollbar { display: none; }
+
+.hero-glow {
+  background:
+    radial-gradient(40% 55% at 85% 25%, rgba(10,87,255,.16), transparent 70%),
+    radial-gradient(35% 45% at 10% 90%, rgba(219,54,120,.10), transparent 70%),
+    var(--color-cream);
+}
+.navy-bg {
+  background:
+    radial-gradient(50% 70% at 90% 0%, rgba(10,87,255,.45), transparent 60%),
+    radial-gradient(40% 60% at 0% 100%, rgba(219,54,120,.22), transparent 60%),
+    #111936;
+}
+.dots { background-image: radial-gradient(rgba(10,87,255,.14) 1px, transparent 1px); background-size: 20px 20px; }
+
+/* phone */
+.phone { border-radius: 44px; background: #0c0c0c; padding: 10px; box-shadow: 0 40px 80px -30px rgba(17,25,54,.55), 0 0 0 1.5px rgba(255,255,255,.06) inset; }
+.phone-screen { border-radius: 35px; overflow: hidden; position: relative; background: #000; }
+.kb { animation: kb 5s ease-out forwards; }
+@keyframes kb { from { transform: scale(1.12) translate(1.5%, 1%); } to { transform: scale(1) translate(0,0); } }
+.hook-shadow { text-shadow: 0 2px 18px rgba(0,0,0,.55), 0 1px 2px rgba(0,0,0,.6); }
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee { animation: marquee 36s linear infinite; }
+.marquee-wrap:hover .marquee { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee, .kb { animation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
